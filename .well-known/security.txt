@@ -1,0 +1,4 @@
+Contact: tel:+918072333954
+Contact: mailto:info@example.com
+Policy: https://example.com/security
+Preferred-Languages: en

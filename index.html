@@ -1,140 +1,153 @@
-<html>
-    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
-    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/1.7.2/fabric.min.js"></script>
-    <body>
-        <canvas id="c" width="300" height="130" style="border:1px solid #ccc"></canvas>
-    </body>
-    </html>
-<script type="text/javascript">
-var canvas = new fabric.Canvas('c', { selection: false });
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>London Salon Bommasandra | Best Salon in Bengaluru</title>
+  <meta name="description" content="Best Salon in Bengaluru for men & women. Haircuts, styling, makeup & customized skin care by London Salon Bommasandra. Book your session today.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="canonical" href="/">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-logo" aria-hidden="true"></span>
+        <span class="brand-title">London Salon Bommasandra</span>
+      </a>
+      <nav class="nav" role="navigation" aria-label="Primary">
+        <a href="/" aria-current="page">Home</a>
+        <a href="/services.html">Services</a>
+        <a href="/gallery.html">Gallery</a>
+        <a href="/team.html">Team</a>
+        <a href="/testimonials.html">Testimonials</a>
+        <a href="/pricing.html">Pricing</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+      <div class="actions">
+        <a class="btn" href="/services.html">View Services</a>
+        <a class="btn btn-accent" href="tel:+918072333954" aria-label="Call +91 80723 33954">Call +91 80723 33954</a>
+        <button class="nav-toggle" data-nav-toggle aria-label="Open menu" aria-expanded="false">Menu</button>
+      </div>
+    </div>
+  </header>
 
-var line, isDown;
-var startPosition,endPosition;
+  <main id="main">
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="/assets/images/hero.jpg" alt="Salon hair styling" loading="eager">
+      </div>
+      <div class="container hero-inner">
+        <div class="surface" style="background:rgba(0,0,0,0.35); backdrop-filter: blur(4px); border:0;">
+          <div style="padding:24px 24px 28px;">
+            <h1>Best Salon in Bengaluru for Men & Women</h1>
+            <p class="muted" style="color:#EAEAEA">At London Salon Bommasandra, we offer expert care with professional haircuts, styling, makeup and customized skin treatments — crafted for confidence and comfort.</p>
+            <div class="cta">
+              <a class="btn btn-accent" href="tel:+918072333954">Book Appointment</a>
+              <a class="btn" href="/services.html">Explore Services</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-canvas.on('mouse:up', function(o){
-  isDown = false;
-  var pointer = canvas.getPointer(o.e);
-  endPosition = pointer;
-  var startPositionPoint = startPosition.y;
-  var endPositionPoint = endPosition.y;
-  if((startPositionPoint>5)&&(startPositionPoint<25)&&(endPositionPoint>65)&&(endPositionPoint<85))
-  {
-    $("#A1").css({"background":"green","color":"#fff"});
-    $("#A2").css({"background":"green","color":"#fff"});
-  }
-  else if((startPositionPoint>5)&&(startPositionPoint<25))
-  {
-    $("#A1").css({"background":"red","color":"#fff"});
-  }
-  else if((startPositionPoint>35)&&(startPositionPoint<55)&&(endPositionPoint>05)&&(endPositionPoint<25))
-  {
-    $("#B1").css({"background":"green","color":"#fff"});
-    $("#B2").css({"background":"green","color":"#fff"});
-  }
-  else if((startPositionPoint>35)&&(startPositionPoint<55))
-  {
-    $("#B1").css({"background":"red","color":"#fff"});
-  }
-  else if((startPositionPoint>65)&&(startPositionPoint<85)&&(endPositionPoint>85)&&(endPositionPoint<120))
-  {
-    $("#C1").css({"background":"green","color":"#fff"});
-    $("#C2").css({"background":"green","color":"#fff"});
-  }
-  else if((startPositionPoint>65)&&(startPositionPoint<85))
-  {
-    $("#C1").css({"background":"red","color":"#fff"});
-  }
-  else if((startPositionPoint>85)&&(startPositionPoint<120)&&(endPositionPoint>35)&&(endPositionPoint<55))
-  {
-    $("#D1").css({"background":"green","color":"#fff"});
-    $("#D2").css({"background":"green","color":"#fff"});
-  }
-  else if((startPositionPoint>85)&&(startPositionPoint<120))
-  {
-    $("#D1").css({"background":"red","color":"#fff"});
-  }
-});
+    <section class="section">
+      <div class="container">
+        <div class="center" style="max-width:800px; margin:0 auto var(--space-7)">
+          <h2>Your trusted neighborhood luxury salon</h2>
+          <p class="muted">Modern hair styling, bridal and party makeup, and customized skin care treatments — delivered by experienced professionals using top-quality products.</p>
+          <div class="features" aria-label="Highlights">
+            <span class="feature">Unisex Salon</span>
+            <span class="feature">Premium Products</span>
+            <span class="feature">Hygienic & Comfortable</span>
+            <span class="feature">Experienced Stylists</span>
+          </div>
+        </div>
 
-canvas.on('mouse:down', function(o){
-  isDown = true;
-  var pointer = canvas.getPointer(o.e);
-  startPosition = pointer;
-  var points = [ pointer.x, pointer.y, pointer.x, pointer.y ];
-  line = new fabric.Line(points, {
-    strokeWidth: 5,
-    fill: 'black',
-    stroke: 'black',
-    originX: 'center',
-    originY: 'center'
-  });
-  canvas.add(line);
-});
+        <div class="grid grid-3">
+          <article class="card">
+            <img src="/assets/images/service-haircut.jpg" alt="Haircut service" loading="lazy">
+            <div class="content">
+              <span class="label">Popular</span>
+              <h3>Haircuts & Styling</h3>
+              <p class="muted">Creative cuts, blow dry, beard styling and more for every occasion.</p>
+              <p><a class="btn" href="/services.html#haircuts">View options</a></p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="/assets/images/service-color.jpg" alt="Hair color service" loading="lazy">
+            <div class="content">
+              <h3>Hair Color</h3>
+              <p class="muted">Root touch-ups, global color, ammonia-free options and highlights.</p>
+              <p><a class="btn" href="/services.html#color">View options</a></p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="/assets/images/service-setting.jpg" alt="Hair spa service" loading="lazy">
+            <div class="content">
+              <h3>Hair Spa</h3>
+              <p class="muted">Detox, protein keratin, and premium repair spa treatments.</p>
+              <p><a class="btn" href="/services.html#spa">View options</a></p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="/assets/images/service-skincare.jpg" alt="Skin care" loading="lazy">
+            <div class="content">
+              <h3>Skin Care</h3>
+              <p class="muted">Customized facials and care tailored to your skin’s needs.</p>
+              <p><a class="btn" href="/services.html#skincare">View options</a></p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="/assets/images/service-makeup.jpg" alt="Makeup service" loading="lazy">
+            <div class="content">
+              <h3>Makeup</h3>
+              <p class="muted">Bridal and party makeup that elevates your natural beauty.</p>
+              <p><a class="btn" href="/services.html#makeup">View options</a></p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="/assets/images/testimonial-1.jpg" alt="Relaxing experience" loading="lazy">
+            <div class="content">
+              <h3>Relaxing Experience</h3>
+              <p class="muted">Clean, comfortable, and welcoming — from consultation to finish.</p>
+              <p><a class="btn" href="/gallery.html">See our work</a></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
 
-canvas.on('mouse:move', function(o){
-  if (!isDown) return;
-  var pointer = canvas.getPointer(o.e);
-
-  line.set({ x2: pointer.x, y2: pointer.y });
-  canvas.renderAll();
-});
-
-
-var $testButton = $('<input/>').attr({
-    type: 'button',
-    name: 'btn1',
-    value: 'A',
-    id: 'A1',
-    style: 'position:absolute;left:50px;top:15px;zindex:2'
-});
-var $testButton1 = $('<input/>').attr({
-   type: 'button',
-    name: 'btn2',
-    value: 'B',
-    id: 'B1',
-    style: 'position:absolute;left:50px;top:45px;zindex:2'
-});
-var $testButton3 = $('<input/>').attr({
-    type: 'button',
-    name: 'btn3',
-    value: 'C',
-    id: 'C1',
-    style: 'position:absolute;left:50px;top:75px;zindex:2'
-});
-var $testButton4 = $('<input/>').attr({
-   type: 'button',
-    name: 'btn4',
-    value: 'D',
-    id: 'D1',
-    style: 'position:absolute;left:50px;top:105px;zindex:2'
-});
-var $testOppoButton1 = $('<input/>').attr({
-   type: 'button',
-    name: 'btn5',
-    value: 'B',
-    id: 'B2',
-    style: 'position:absolute;left:250px;top:15px;zindex:2'
-});
-var $testOppoButton4 = $('<input/>').attr({
-   type: 'button',
-    name: 'btn6',
-    value: 'D',
-    id: 'D2',
-    style: 'position:absolute;left:250px;top:45px;zindex:2'
-});
-var $testOppoButton = $('<input/>').attr({
-    type: 'button',
-    name: 'btn7',
-    value: 'A',
-    id: 'A2',
-    style: 'position:absolute;left:250px;top:75px;zindex:2'
-});
-var $testOppoButton3 = $('<input/>').attr({
-    type: 'button',
-    name: 'btn8',
-    value: 'C',
-    id: 'C2',
-    style: 'position:absolute;left:250px;top:105px;zindex:2'
-});
-$('body').append($testButton,$testButton1,$testButton3,$testButton4,$testOppoButton1,$testOppoButton4,$testOppoButton,$testOppoButton3);
-
-</script>
+  <footer role="contentinfo">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-logo" aria-hidden="true"></span>
+          <div>
+            <strong>London Salon Bommasandra</strong>
+            <p class="muted small">Premium unisex salon in Bengaluru.</p>
+          </div>
+        </div>
+        <div class="hr"></div>
+        <p class="small muted">© <span id="year"></span> London Salon Bommasandra. All rights reserved.</p>
+      </div>
+      <nav aria-label="Footer">
+        <p><a href="/services.html">Services</a></p>
+        <p><a href="/pricing.html">Pricing</a></p>
+        <p><a href="/gallery.html">Gallery</a></p>
+      </nav>
+      <div>
+        <p><strong>Book now</strong></p>
+        <p><a class="btn btn-accent" href="tel:+918072333954">Call +91 80723 33954</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/main.js" defer></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+</body>
+</html>
